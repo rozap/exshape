@@ -5,7 +5,7 @@ defmodule Exshape.Mixfile do
     [
       app: :exshape,
       version: "2.2.7",
-      elixir: "~> 1.5",
+      elixir: "~> 1.16",
       description: description(),
       package: package(),
       build_embedded: Mix.env() == :prod,
