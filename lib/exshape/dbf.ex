@@ -203,7 +203,7 @@ defmodule Exshape.Dbf do
 
   defp do_read(%State{mode: {:row, %Column{field_length: len} = c, _}} = s, bin) do
     case bin do
-      <<value::binary-size(len), rest::binary>> ->
+      <<value::binary-size(^len), rest::binary>> ->
         s
         |> put_datum(munge(c.field_type, value))
         |> next_column()
